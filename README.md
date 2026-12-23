@@ -41,7 +41,3 @@ hardware prototype that reads muscle activity from a surface emg sensor, maps co
 ## block diagram
 
 ![system block diagram](docs/block_diagram.png)
-
-## publication
-
-* submitted to the **6th ieee bangalore humanitarian technology conference (bhtc 2026)** — *paper id 227*.
