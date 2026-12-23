@@ -21,10 +21,10 @@ hardware prototype that reads muscle activity from a surface emg sensor, maps co
 ```text
 ├── src/
 │   ├── emg_transmitter.ino
-│   └── emg_receiver.ino
-├── docs/
-│   ├── prototype.png
-│   └── block_diagram.png
+│   ├── emg_receiver.ino
+│   ├── prototype.png.jpeg
+│   ├── tx_block_diagram.png
+│   └── rx_block_diagram.png
 └── README.md
 ```
 
@@ -36,8 +36,12 @@ hardware prototype that reads muscle activity from a surface emg sensor, maps co
 
 ## prototype
 
-![emg controlled ev prototype](docs/prototype.png)
+![emg controlled ev prototype](src/prototype.png.jpeg)
 
 ## block diagram
 
-![system block diagram](docs/block_diagram.png)
+### transmitter
+![transmitter block diagram](src/tx_block_diagram.png)
+
+### receiver
+![receiver block diagram](src/rx_block_diagram.png)
