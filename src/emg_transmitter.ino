@@ -197,20 +197,4 @@ void sendToServer(int command) {
     Serial.println("wifi disconnected!");
   }
 }
-```[cite: 82, 83, 84, 85, 86]
 
----
-
-### Step 5: Upload the Two Pictures into `docs/`
-Take clean screenshots/crops of these two pages from **`FINALLLLLLL_merged (1).pdf`** and save them with these exact lowercase filenames:
-* **`prototype.png`** — Figure 4.12 (your assembled hardware prototype) on **page 55**[cite: 64]
-* **`block_diagram.png`** — Figure 3.1 (Transmitter & Receiver block diagram) on **page 11**[cite: 20]
-
-Then upload them so `docs/` sits at the top level (next to `src/` and `README.md`):
-1. Go back to the **main repo page** (make sure you are **not** inside `src/`).
-2. Click **Add file → Create new file**, type **`docs/temp.txt`**, and click **Commit changes...**.
-3. Open the new **`docs`** folder → click **Add file → Upload files**.
-4. Drag in **`prototype.png`** and **`block_diagram.png`** → click **Commit changes**.
-5. Open **`temp.txt`** → click the **`...`** menu → **Delete file** → commit.
-
-Refresh your main repo page and both images should render automatically inside `README.md`.
